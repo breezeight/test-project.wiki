@@ -2,17 +2,17 @@
 Issue templates: https://github.com/breezeight/test-project/tree/main/.github/ISSUE_TEMPLATE
 
 
-Milestone:
+# Milestone
 we use Milestones to plan a Release
 
-Board Columns:
+# Board Columns
 - Backlog: ideas and issues that still requires further discussions
 - To Do: issues candidates for development
 - Next Sprint: issues planned for the next sprint, we are currently using 2 week sprints.
 - Current Sprint: issues planned for the current sprint, we are currently using 2 week sprints.
 - Done: tasks that have already been done;This column is useful to do "Sprint Review", after the review we could empty this column using "archive all cards"
 
-Labels:
+# Labels
 * NOTA: ho preso spunto da qua https://seantrane.com/posts/logical-colorful-github-labels-18230/#:~:text=Issue%2FPR%20labels%20should%20only,intuitive%20at%2Da%2Dglance. 
 * "story points: {1,2,3,5,8,13,21}"
 Main types
@@ -51,7 +51,15 @@ issues that are blocked and need some action or decision until the development c
 REQUIRED LINK: link to the issues that are blocking
 * "priority: low, medium, high, high"
 
+# Automation
+
+* Automatically add repo issues to a project board:
+Community github action https://github.com/srggrs/assign-one-project-github-action
+L'ho testata qua: https://github.com/breezeight/test-project/blob/main/.github/workflows/auto-assign-issue-tp-project.yml, configurando il token qua: https://github.com/breezeight/test-project/settings/secrets/actions 
 
 
+
+
+# Misc
 To cross-link issues use the syntax "- [ ] #1"
 
