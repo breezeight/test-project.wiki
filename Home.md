@@ -3,12 +3,11 @@ Milestone:
 we use Milestones to plan a Release
 
 Board Columns:
-Backlog: ideas and issues that still requires further discussions
-To Do: issues candidates for development
-Next Sprint: issues planned for the next sprint, we are currently using 2 week sprints.
-Current Sprint: issues planned for the current sprint, we are currently using 2 week sprints.
-Done: tasks that have already been done;
-This column is useful to do "Sprint Review", after the review we could empty this column using "archive all cards"
+- Backlog: ideas and issues that still requires further discussions
+- To Do: issues candidates for development
+- Next Sprint: issues planned for the next sprint, we are currently using 2 week sprints.
+- Current Sprint: issues planned for the current sprint, we are currently using 2 week sprints.
+- Done: tasks that have already been done;This column is useful to do "Sprint Review", after the review we could empty this column using "archive all cards"
 
 Labels:
 NOTA: ho preso spunto da qua https://seantrane.com/posts/logical-colorful-github-labels-18230/#:~:text=Issue%2FPR%20labels%20should%20only,intuitive%20at%2Da%2Dglance. 
