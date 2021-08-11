@@ -1,4 +1,7 @@
 
+Issue templates: https://github.com/breezeight/test-project/tree/main/.github/ISSUE_TEMPLATE
+
+
 Milestone:
 we use Milestones to plan a Release
 
