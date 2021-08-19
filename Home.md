@@ -43,7 +43,9 @@ REQUIRED LINK: link to the story/API you are enhancing
 * "design"
 add it to stories/epic which requires design analysis
 
-**Status** 
+**Status**
+* "status-help-wanted" 
+added by the assignee who seek for help
 * "status-wontfix"
 add it when you close an issue without implementing it
 * "status-duplicate"
