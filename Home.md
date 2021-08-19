@@ -14,42 +14,47 @@ we use Milestones to plan a Release
 
 # Labels
 * NOTA: ho preso spunto da qua https://seantrane.com/posts/logical-colorful-github-labels-18230/#:~:text=Issue%2FPR%20labels%20should%20only,intuitive%20at%2Da%2Dglance. 
-* "story points: {1,2,3,5,8,13,21}"
-Main types
- all issues should have ONE of these labels
-* "type: epic"
+
+**Main types**: all issues should have ONE of these labels
+* "epic"
 It's a large story that can be broken down into smaller stories.
 Captures a large body of work. It may take several sprints to complete an epic. It's not required that every story is connected to an epic. A story could become an epic when you understand that is too big to be implemented in a single sprint/milestone.
-* "type: story"
+* "story"
 Captures a description of a feature from an end-user perspective.
 The user story describes the type of user, what they want and why. A user story helps to create a simplified description of a requirement. When you start working on a user story, implementation details could be added at the end of the story description or they could be broken up into individual tasks that make up the story (useful when you need to split the effort between sprints or developers, especially for more complex stories).
-* "type: task":
+* "task":
 tasks are the steps required to complete a Story/Bug or a chore. They help you organize design, development, and bug fixes before the Story release. Useful when
 you need to split the effort between sprints or developers, especially for more complex stories
 you need to assign an activity not connected to a story (ex: devops, documentation, maintenance, etc )
-* "type: bug"
-Secondary types
-Additional labels to provide more detailed information 
-* "type: maintenance"
+* "bug"
+
+**Secondary types**: Additional labels to provide more detailed information
+
+* "maintenance"
 Refactor, security updates. Possibly not connected to a story.
-* "type: breaking"
+* "breaking"
 All stories or tasks which introduce breaking changes at API or UX level
 REQUIRED LINK: link to the story/API you are breaking 
-* "type: enhancement"
+* "enhancement"
+An enhancement of an existing story implementation.
 REQUIRED LINK: link to the story/API you are enhancing
-* "type: documentation"
-da aggiungere a task di pura documentazione
-* "type: design"
-da aggiungere ai task di analisi/design
-Status
-* "status: wontfix"
-da aggiungere quando si decide di scartare una issue
-* "status: duplicate"
+* "documentation"
+ add it to documentation only tasks
+* "design"
+add it to stories/epic which requires design analysis
+
+**Status** 
+* "status-wontfix"
+add it when you close an issue without implementing it
+* "status-duplicate"
 REQUIRED LINK: link to the duplicated issue
-* "status: blocked"
-issues that are blocked and need some action or decision until the development can start;
+* "status-blocked"
+ it needs some action or decision until the development can start
 REQUIRED LINK: link to the issues that are blocking
-* "priority: low, medium, high, high"
+* priority-{low, medium, high, high}
+* story-points-{1,2,3,5,8,13,21}
+
+
 
 # Automation
 
